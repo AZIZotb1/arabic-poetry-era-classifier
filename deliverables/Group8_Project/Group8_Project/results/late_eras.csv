@@ -1,8 +1,0 @@
-era_en,excerpts,TF-IDF + LR,CAMeLBERT-CA,Ensemble
-Mukhadramun,300,0.027,0.017,0.013
-Islamic,144,0.056,0.0,0.007
-Fatimid,300,0.147,0.2,0.153
-Ayyubid,300,0.363,0.407,0.37
-Mamluk,300,0.48,0.533,0.523
-Between Two Dynasties,300,0.05,0.017,0.02
-Ottoman,300,0.797,0.803,0.793

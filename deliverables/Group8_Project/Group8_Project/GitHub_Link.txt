@@ -1,6 +1,0 @@
-GitHub repository: https://github.com/AZIZotb1/arabic-poetry-era-classifier
-Trained models: https://huggingface.co/aziz-dev0/camelbert-classical-vs-modern-poems
-Data splits: https://huggingface.co/datasets/aziz-dev0/classical-vs-modern-poems-splits
-
-Open Classical_vs_Modern_Arabic_Poetry.ipynb and choose Run all (Jupyter or Google Colab).
-The data splits and trained models download automatically from the Hugging Face Hub.

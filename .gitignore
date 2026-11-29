@@ -8,3 +8,4 @@ results/train_log.jsonl
 deliverables/*.zip
 *.zip
 scripts/docs/node_modules/
+deliverables/Group8_Project/

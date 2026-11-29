@@ -1,7 +1,0 @@
-train_subset,normalisation,train_poems,dev_macro_f1
-all poems (class-weighted),light,31999,0.9174
-"balanced, no poet cap",light,25890,0.9146
-"balanced, <=300 poems per poet",light,22820,0.9132
-all poems (class-weighted),full,31999,0.9092
-"balanced, no poet cap",full,25890,0.9067
-"balanced, <=300 poems per poet",full,22820,0.904
