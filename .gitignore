@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+# data splits are hosted on the Hugging Face Hub (downloaded by the notebook)
+data/
+# trained models are hosted on the Hugging Face Hub (downloaded by the notebook)
+models/
+results/train_log.jsonl
+deliverables/*.zip
+*.zip
+scripts/docs/node_modules/

@@ -1,0 +1,5 @@
+run,model,lr,normalisation,best_dev_macro_f1,epochs_run,minutes
+A_ca_lr2e-5,bert-base-arabic-camelbert-ca,2e-05,full,0.9109,3.75,33.1
+B_ca_lr3e-5,bert-base-arabic-camelbert-ca,3e-05,full,0.9085,2.25,20.6
+C_ca_light,bert-base-arabic-camelbert-ca,2e-05,light,0.9148,2.0,69.0
+D_mix,bert-base-arabic-camelbert-mix,2e-05,light,0.8961,2.24,13.9

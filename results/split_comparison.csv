@@ -1,0 +1,3 @@
+,test macro F1 (TF-IDF),test poets seen in training
+poet split (ours),0.8978,0%
+random split,0.9112,98%
