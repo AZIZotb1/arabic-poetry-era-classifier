@@ -1,0 +1,6 @@
+era_en,n,TF-IDF + LR,CAMeLBERT-CA,Ensemble
+Pre-Islamic,188,0.9787,1.0,0.9947
+Umayyad,181,0.9503,0.9724,0.9724
+Abbasid,1381,0.9225,0.9312,0.9435
+Andalusian,701,0.7504,0.7061,0.7575
+Modern,2451,0.916,0.9143,0.9266

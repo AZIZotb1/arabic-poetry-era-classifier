@@ -1,0 +1,14 @@
+{
+  "TF-IDF + LR": {
+    "accuracy": 0.8978,
+    "macro_f1": 0.8978
+  },
+  "CAMeLBERT-CA": {
+    "accuracy": 0.8947,
+    "macro_f1": 0.8947
+  },
+  "Ensemble": {
+    "accuracy": 0.9115,
+    "macro_f1": 0.9114
+  }
+}
